@@ -1,0 +1,14 @@
+[
+  {"kullanici_no": "C0001", "ad_soyad": "Deniz Deneme", "eposta": "deniz.deneme@ornek.test", "ise_giris": "2021-03-01",
+   "hak_edilen_gun": 20, "devreden_gun": 0, "kullanilan_gun": 8, "kalan_gun": 12, "talepler": []},
+  {"kullanici_no": "C0002", "ad_soyad": "Ece Kurmaca", "eposta": "ece.kurmaca@ornek.test", "ise_giris": "2024-06-10",
+   "hak_edilen_gun": 14, "devreden_gun": 0, "kullanilan_gun": 12, "kalan_gun": 2,
+   "talepler": [{"talep_no": "IZN-2041", "tur": "yillik", "baslangic": "2026-12-28", "bitis": "2026-12-29", "is_gunu": 2,
+                 "durum": "beklemede", "durum_aciklamasi": "Yönetici onayı bekleniyor (2026-12-07'den beri)"}]},
+  {"kullanici_no": "C0003", "ad_soyad": "Can Prova", "eposta": "can.prova@ornek.test", "ise_giris": "2019-09-16",
+   "hak_edilen_gun": 20, "devreden_gun": 3, "kullanilan_gun": 13, "kalan_gun": 10,
+   "talepler": [{"talep_no": "IZN-1987", "tur": "yillik", "baslangic": "2026-08-10", "bitis": "2026-08-21", "is_gunu": 10,
+                 "durum": "kullanildi", "durum_aciklamasi": "Tamamlandı"}]},
+  {"kullanici_no": "C0004", "ad_soyad": "Selin Örneksoy", "eposta": "selin.orneksoy@ornek.test", "ise_giris": "2025-11-03",
+   "hak_edilen_gun": 14, "devreden_gun": 0, "kullanilan_gun": 0, "kalan_gun": 14, "talepler": []}
+]

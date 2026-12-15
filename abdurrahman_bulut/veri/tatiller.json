@@ -1,0 +1,17 @@
+{
+  "_not": "Resmî tatiller. deger: 1 = tam gün, 0.5 = öğleden sonra (arife). Dini bayramlar Diyanet takvimine göre; her yıl İK günceller.",
+  "2027-01-01": {"ad": "Yılbaşı", "deger": 1},
+  "2027-03-08": {"ad": "Ramazan Bayramı arifesi", "deger": 0.5},
+  "2027-03-09": {"ad": "Ramazan Bayramı 1. gün", "deger": 1},
+  "2027-03-10": {"ad": "Ramazan Bayramı 2. gün", "deger": 1},
+  "2027-03-11": {"ad": "Ramazan Bayramı 3. gün", "deger": 1},
+  "2027-04-23": {"ad": "Ulusal Egemenlik ve Çocuk Bayramı", "deger": 1},
+  "2027-05-01": {"ad": "Emek ve Dayanışma Günü", "deger": 1},
+  "2027-05-17": {"ad": "Kurban Bayramı 2. gün", "deger": 1},
+  "2027-05-18": {"ad": "Kurban Bayramı 3. gün", "deger": 1},
+  "2027-05-19": {"ad": "Kurban Bayramı 4. gün ve 19 Mayıs", "deger": 1},
+  "2027-07-15": {"ad": "Demokrasi ve Millî Birlik Günü", "deger": 1},
+  "2027-08-30": {"ad": "Zafer Bayramı", "deger": 1},
+  "2027-10-28": {"ad": "Cumhuriyet Bayramı arifesi", "deger": 0.5},
+  "2027-10-29": {"ad": "Cumhuriyet Bayramı", "deger": 1}
+}
